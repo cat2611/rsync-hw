@@ -32,8 +32,9 @@
 
 ```
 
-![Название скриншота 1](ссылка на скриншот 1)
+![Задание 1](https://github.com/cat2611/rsync-hw/blob/main/img/rsync-tasc1.PNG)
 
+![Задание 1.1](https://github.com/cat2611/rsync-hw/blob/main/img/rsync-tasc1.1.PNG)
 
 ---
 
